@@ -1,0 +1,2 @@
+D:\reactProject\jaipur\annotation-console\__tests__\tasksSelectors.test.ts
+D:\reactProject\jaipur\annotation-console\__tests__\normalize.test.ts

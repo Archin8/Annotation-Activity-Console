@@ -1,0 +1,23 @@
+
+> annotation-console@0.1.0 test
+> jest --runInBand --verbose
+
+  console.warn
+    [Normalization Warning] annotationCount for task 1 is unparseable string: "invalid". Falling back to 0.
+
+    [0m [90m 72 |[39m       annotationCount [33m=[39m parsed[33m;[39m
+     [90m 73 |[39m     } [36melse[39m {
+    [31m[1m>[22m[39m[90m 74 |[39m       console[33m.[39mwarn([32m`[Normalization Warning] annotationCount for task ${id} is unparseable string: "${record.annotationCount}". Falling back to 0.`[39m)[33m;[39m
+     [90m    |[39m                     [31m[1m^[22m[39m
+     [90m 75 |[39m     }
+     [90m 76 |[39m   } [36melse[39m [36mif[39m (record[33m.[39mannotationCount [33m!==[39m undefined [33m&&[39m record[33m.[39mannotationCount [33m!==[39m [36mnull[39m) {
+     [90m 77 |[39m     console[33m.[39mwarn([32m`[Normalization Warning] annotationCount for task ${id} is of unexpected type: ${typeof record.annotationCount}. Falling back to 0.`[39m)[33m;[39m[0m
+
+      at normalizeTask (src/lib/normalize.ts:74:21)
+      at Object.<anonymous> (__tests__/normalize.test.ts:120:59)
+
+Test Suites: 2 passed, 2 total
+Tests:       12 passed, 12 total
+Snapshots:   0 total
+Time:        17.808 s
+Ran all test suites.
